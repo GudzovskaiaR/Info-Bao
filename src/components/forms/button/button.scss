@@ -1,13 +1,42 @@
 //<BUTTONS (a.btn+tab)>
 // Сніппет (HTML): btn
+
 .button {
 	display: inline-flex;
-	padding: 0px 0px;
-	@media (any-hover: hover) {
-		&:hover {
-		}
-	}
-	&--fw {
-		width: 100%;
-	}
+    font-family: 'Playfair Display';
+    line-height: 1.3;
+    font-size: 14px;
+    transition:
+        background-color ease 0.5s,
+        color ease 0.5s,
+        border-color ease 0.5s;
+    &--hero {
+        font-size: 13px;
+        padding-inline: 13px;
+        padding-top: 8px;
+        padding-bottom: 9px;
+        border: solid 1px #fff;
+        color: #fff;
+
+        @media (any-hover: hover) {
+            &:hover {
+                background-color: var(--silver-gray-color);
+                color: var(--dark-charcoal-color);
+                border-color: var(--dark-charcoal-color);
+            }
+        }
+    }
+    &--black {
+        border: solid 1px #000;
+        color: #000;
+        padding-inline: 50px;
+        padding-block: 10px;
+        @media (any-hover: hover) {
+            &:hover {
+                background-color: var(--silver-gray-color);
+                color: var(--dark-charcoal-color);
+                border-color:var(--silver-gray-color);
+            }
+        }
+    }
 }
