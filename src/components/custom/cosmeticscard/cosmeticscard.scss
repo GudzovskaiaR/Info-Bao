@@ -1,0 +1,29 @@
+.cosmetics-card {
+    // .cosmetics-card__link
+
+    &__link {
+    }
+
+    // .cosmetics-card__image
+
+    &__image {
+        display: block;
+        width: 100%;
+        height: auto;
+        max-width: 200px;
+        aspect-ratio: 200 / 208;
+        object-fit: contain;
+        margin-bottom: 16px;
+    }
+
+    // .cosmetics-card__title
+
+    &__title {
+        font-style: normal;
+        font-weight: 400;
+        line-height: 1.35;
+        max-width: 195px;
+        text-transform: capitalize;
+        @include adaptiveValue('font-size', 20, 12);
+    }
+}

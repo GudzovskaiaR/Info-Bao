@@ -124,7 +124,10 @@ body {
         color: #fff;
     }
     &--30 {
-        @include adaptiveValue('font-size', 30, 20);
+        @include adaptiveValue('font-size', 30, 25);
+    }
+    &--36 {
+        @include adaptiveValue('font-size', 36, 25);
     }
 }
 // -----------------Logo------------------------------

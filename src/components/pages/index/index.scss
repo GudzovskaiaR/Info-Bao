@@ -189,7 +189,7 @@
         transition:
             opacity 0.8s ease,
             transform 0.8s ease;
-             &.--watcher-view {
+        &.--watcher-view {
             opacity: 1;
             transform: translateY(0);
         }
@@ -234,4 +234,78 @@
     }
 }
 
-// =================================
+// ================cosmetics-info =================
+
+.cosmetics-info {
+    // .cosmetics-info__container
+
+    &__container {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        @include adaptiveValue('padding-top', 63, 30);
+        @include adaptiveValue('padding-bottom', 127, 40);
+     &::before,
+&::after {
+	content: '';
+	position: absolute;
+	left: 0;
+	width: 100%;
+	height: 1px;
+	background: var(--warm-gray-color);
+}
+
+&::before {
+	top: 0;
+}
+
+&::after {
+	bottom: 0;
+}
+    }
+
+    // .cosmetics-info__title
+
+    &__title {
+        &:not(:last-child) {
+            @include adaptiveValue('margin-bottom', 31, 15);
+        }
+    }
+
+    // .cosmetics-info__categories
+
+    &__categories {
+    }
+
+    // .cosmetics-info__cards
+
+    &__cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 92px;
+        row-gap: 76px;
+        @include adaptiveValue('column-gap', 92, 15);
+        @include adaptiveValue('row-gap', 76, 15);
+        @include adaptiveValue('margin-bottom',118, 30);
+    }
+
+    // .cosmetics-info__button
+
+    &__button {
+    }
+}
+.categories-cosmetics-info {
+    display: flex;
+    flex-direction: column;
+    @include adaptiveValue("padding-bottom",101 ,30 );
+    &__link{
+       font-family: "Playfair Display";
+        font-size: 16px;
+         &:not(:last-child) {
+    @include adaptiveValue("margin-bottom",22 ,10 );
+   }
+    }
+  
+}
