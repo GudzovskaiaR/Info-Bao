@@ -183,7 +183,7 @@
             transform: translateY(0);
         }
     }
-    &__button {
+    &__button.button {
         opacity: 0;
         transform: translateY(20px);
         transition:
@@ -247,23 +247,23 @@
         justify-content: center;
         @include adaptiveValue('padding-top', 63, 30);
         @include adaptiveValue('padding-bottom', 127, 40);
-     &::before,
-&::after {
-	content: '';
-	position: absolute;
-	left: 0;
-	width: 100%;
-	height: 1px;
-	background: var(--warm-gray-color);
-}
-
-&::before {
-	top: 0;
-}
-
-&::after {
-	bottom: 0;
-}
+        &::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 1px;
+            background: var(--warm-gray-color);
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform 1.2s ease;
+        }
+        &.--watcher-view {
+            &::before {
+                transform: scaleX(1);
+            }
+        }
     }
 
     // .cosmetics-info__title
@@ -288,24 +288,110 @@
         row-gap: 76px;
         @include adaptiveValue('column-gap', 92, 15);
         @include adaptiveValue('row-gap', 76, 15);
-        @include adaptiveValue('margin-bottom',118, 30);
-    }
-
-    // .cosmetics-info__button
-
-    &__button {
+        @include adaptiveValue('margin-bottom', 118, 30);
+        @media (max-width: toEm($tablet)) {
+            grid-template-columns: repeat(2, 1fr);
+        }
     }
 }
 .categories-cosmetics-info {
     display: flex;
     flex-direction: column;
-    @include adaptiveValue("padding-bottom",101 ,30 );
-    &__link{
-       font-family: "Playfair Display";
+    @include adaptiveValue('padding-bottom', 101, 30);
+    &__link {
+        position: relative;
+        align-self: center;
+        font-family: 'Playfair Display';
         font-size: 16px;
-         &:not(:last-child) {
-    @include adaptiveValue("margin-bottom",22 ,10 );
-   }
+
+        &::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background-color: currentColor;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s ease;
+        }
+
+        @media (any-hover: hover) {
+            &:hover::after {
+                transform: scaleX(1);
+            }
+        }
+
+        &:focus-visible::after {
+            transform: scaleX(1);
+        }
+        &:not(:last-child) {
+            @include adaptiveValue('margin-bottom', 22, 10);
+        }
     }
-  
+}
+// =========Animations==============
+.cosmetics-card {
+    opacity: 0;
+    transform: translateY(30px);
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+
+    &.--watcher-view {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.cosmetics-info {
+    &__title {
+        opacity: 0;
+        transform: translateY(30px);
+        transition:
+            opacity 0.8s ease,
+            transform 0.8s ease;
+
+        &.--watcher-view {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    &__categories {
+        opacity: 0;
+        transform: translateY(15px);
+        transition:
+            opacity 0.8s ease,
+            transform 0.8s ease;
+        transition-delay: 0.15s;
+
+        &.--watcher-view {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+    &__cards {
+        @for $i from 1 through 6 {
+            .cosmetics-card:nth-child(#{$i}) {
+                transition-delay: #{($i - 1) * 0.12}s;
+            }
+        }
+    }
+}
+.cosmetics-info {
+    &__button.button {
+        opacity: 0;
+        transform: translateY(20px);
+        transition:
+            opacity 0.8s ease,
+            transform 0.8s ease,
+            background-color 0.5s ease,
+            color 0.5s ease,
+            border-color 0.5s ease;
+
+        &.--watcher-view {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
 }

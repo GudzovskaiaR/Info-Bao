@@ -2,6 +2,7 @@
 // Сніппет (HTML): btn
 
 .button {
+    opacity: 0;
 	display: inline-flex;
     font-family: 'Playfair Display';
     line-height: 1.3;
@@ -27,6 +28,7 @@
         }
     }
     &--black {
+       
         border: solid 1px #000;
         color: #000;
         padding-inline: 50px;

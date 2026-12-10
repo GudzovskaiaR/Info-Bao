@@ -79,98 +79,66 @@
         <a
             data-fls-watcher
             data-fls-watcher-once
-            data-fls-button
             href="#"
             class="about__button button button--black"
             >More</a
         >
     </section>
     <section class="cosmetics-info">
-        <div class="cosmetics-info__container">
-            <h2 class="cosmetics-info__title title title--36">Cosmetics Info</h2>
-            <div class="cosmetics-info__categories categories-cosmetics-info">
+        <div
+            data-fls-watcher
+            data-fls-watcher-once
+            class="cosmetics-info__container"
+        >
+            <h2
+                data-fls-watcher
+                data-fls-watcher-once
+                class="cosmetics-info__title title title--36"
+            >
+                Cosmetics Info
+            </h2>
+            <div
+                data-fls-watcher
+                data-fls-watcher-once
+                class="cosmetics-info__categories categories-cosmetics-info"
+            >
                 <button class="categories-cosmetics-info__link">Korean</button>
-                <button class="categories-cosmetics-info__link">Europian</button>
-                <button class="categories-cosmetics-info__link">American</button>
+                <button class="categories-cosmetics-info__link">
+                    Europian
+                </button>
+                <button class="categories-cosmetics-info__link">
+                    American
+                </button>
             </div>
             <div class="cosmetics-info__cards">
-                <article data-fls-cosmeticscard class="cosmetics-card">
-                    <a href="#" class="cosmetics-card__link">
-                        <img
-                            src="@img/cosmetics-info/Cream-Lancome.png"
-                            alt=""
-                            class="cosmetics-card__image"
-                        />
-                        <h3 class="cosmetics-card__title title">
-                            lancome genifique youth activating day cream
-                        </h3>
-                    </a>
-                </article>
-                <article data-fls-cosmeticscard class="cosmetics-card">
-                    <a href="#" class="cosmetics-card__link">
-                        <img
-                            src="@img/cosmetics-info/Cream-Lancome.png"
-                            alt=""
-                            class="cosmetics-card__image"
-                        />
-                        <h3 class="cosmetics-card__title title">
-                            lancome genifique youth activating day cream
-                        </h3>
-                    </a>
-                </article>
-                <article data-fls-cosmeticscard class="cosmetics-card">
-                    <a href="#" class="cosmetics-card__link">
-                        <img
-                            src="@img/cosmetics-info/Cream-Lancome.png"
-                            alt=""
-                            class="cosmetics-card__image"
-                        />
-                        <h3 class="cosmetics-card__title title">
-                            lancome genifique youth activating day cream
-                        </h3>
-                    </a>
-                </article>
-                <article data-fls-cosmeticscard class="cosmetics-card">
-                    <a href="#" class="cosmetics-card__link">
-                        <img
-                            src="@img/cosmetics-info/Cream-Lancome.png"
-                            alt=""
-                            class="cosmetics-card__image"
-                        />
-                        <h3 class="cosmetics-card__title title">
-                            lancome genifique youth activating day cream
-                        </h3>
-                    </a>
-                </article>
-                <article data-fls-cosmeticscard class="cosmetics-card">
-                    <a href="#" class="cosmetics-card__link">
-                        <img
-                            src="@img/cosmetics-info/Cream-Lancome.png"
-                            alt=""
-                            class="cosmetics-card__image"
-                        />
-                        <h3 class="cosmetics-card__title title">
-                            lancome genifique youth activating day cream
-                        </h3>
-                    </a>
-                </article>
-                <article data-fls-cosmeticscard class="cosmetics-card">
-                    <a href="#" class="cosmetics-card__link">
-                        <img
-                            src="@img/cosmetics-info/Cream-Lancome.png"
-                            alt=""
-                            class="cosmetics-card__image"
-                        />
-                        <h3 class="cosmetics-card__title title">
-                            lancome genifique youth activating day cream
-                        </h3>
-                    </a>
-                </article>
+                <include
+                    src="@components/custom/cosmeticscard/cosmeticscard.html"
+                    locals='{"link":"#","image":"@img/cosmetics-info/serum.png","title":"Cosrx AC Collection Blemish Spot Clearing Serum"}'
+                ></include>
+                <include
+                    src="@components/custom/cosmeticscard/cosmeticscard.html"
+                    locals='{"link":"#","image":"@img/cosmetics-info/emulsion.png","title":"CHI Luxury Black Seed Oil Dry Oil"}'
+                ></include>
+                <include
+                    src="@components/custom/cosmeticscard/cosmeticscard.html"
+                    locals='{"link":"#","image":"@img/cosmetics-info/cream.png","title":"Heimish Bulgarian Rose Satin Cream"}'
+                ></include>
+                <include
+                    src="@components/custom/cosmeticscard/cosmeticscard.html"
+                    locals='{"link":"#","image":"@img/cosmetics-info/Serum-La Roche.png","title":"La Roche-Posay Hyalu B5 Serum"}'
+                ></include>
+                <include
+                    src="@components/custom/cosmeticscard/cosmeticscard.html"
+                    locals='{"link":"#","image":"@img/cosmetics-info/Cream-Lancome.png","title":"Lancome Genifique Youth Activating Day Cream"}'
+                ></include>
+                <include
+                    src="@components/custom/cosmeticscard/cosmeticscard.html"
+                    locals='{"link":"#","image":"@img/cosmetics-info/mask.png","title":"Dermalogica Daily Skin Health Charcoal Rescue Masque"}'
+                ></include>
             </div>
             <a
                 data-fls-watcher
                 data-fls-watcher-once
-                data-fls-button
                 href="#"
                 class="cosmetics-info__button button button--black"
                 >More</a
