@@ -145,4 +145,32 @@
             >
         </div>
     </section>
+    <section class="blogs">
+        <div data-fls-watcher
+            data-fls-watcher-once class="blogs__container">
+            <h2 data-fls-watcher
+                data-fls-watcher-once class="blogs__title title title--36">Blogs</h2>
+            <div class="blogs__cards">
+                <include
+                    src="@components/custom/blogcard/blogcard.html"
+                    locals='{"image":"@img/blogs/acne.png","title":"Acne","link":"#"}'
+                ></include>
+                <include
+                    src="@components/custom/blogcard/blogcard.html"
+                    locals='{"image":"@img/blogs/freckles.png","title":"Freckles","link":"#"}'
+                ></include>
+                <include
+                    src="@components/custom/blogcard/blogcard.html"
+                    locals='{"image":"@img/blogs/clay mask.png","title":"Clay mask","link":"#"}'
+                ></include>
+            </div>
+            <a
+                data-fls-watcher
+                data-fls-watcher-once
+                href="#"
+                class="cosmetics-info__button button button--black"
+                >More</a
+            >
+        </div>
+    </section>
 </div>

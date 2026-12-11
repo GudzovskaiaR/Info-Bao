@@ -1,7 +1,8 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
-	<include src="@components/layout/head/head.html" locals='{
+    <include
+        src="@components/layout/head/head.html"
+        locals='{
 		"title":"Розробка компонентів",
 		"preloader": {
 			"enable":"false",
@@ -10,24 +11,32 @@
 		"noindex":"true",
 		"keywords":"",
 		"description":""
-		}'>
-	</include>
-	<style>
-		.components{
-			padding-block: 50px;
-			display: flex;
-			flex-direction: column;
-			gap: 30px;
-		}
-	</style>
-	<body>
-		<div class="components">
-			<div class="components__container">
-				<div class="components__item">
-				<include src="@components/custom/cosmeticscard/cosmeticscard.html"></include>
-				</div>
-			</div>
-		</div>
-	</body>
-	<script type="module" src="@js/app.js"></script>
+		}'
+    >
+    </include>
+    <style>
+        .components {
+            padding-block: 50px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+    </style>
+    <body>
+        <div class="components">
+            <div class="components__container">
+                <include
+                    src="@components/custom/cosmeticscard/cosmeticscard.html"
+                    locals='{"link":"#","image":"@img/cosmetics-info/serum.png","title":"Cosrx AC Collection Blemish Spot Clearing Serum"}'
+                ></include>
+                <div class="components__item">
+                    <include
+                        src="@components/custom/blogcard/blogcard.html"
+                        locals='{"image":"@img/blogs/acne.png","title":"Acne","link":"#"}'
+                    ></include>
+                </div>
+            </div>
+        </div>
+    </body>
+    <script type="module" src="@js/app.js"></script>
 </html>

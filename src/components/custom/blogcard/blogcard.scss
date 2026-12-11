@@ -1,0 +1,99 @@
+.blogcard {
+  position: relative;
+    max-width: 251px;
+    width: 100%;
+    aspect-ratio: 251/315;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+   
+
+    // .blogcard__image-wrapper
+
+    &__image-wrapper {
+        position: absolute;
+        // max-width: 251px;
+        width: 100%;
+        inset: 0;
+        overflow: hidden;
+        z-index: 1;
+    }
+
+    // .blogcard__image
+
+    &__image {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+
+        transition: transform 0.7s ease;
+        
+    }
+@media (any-hover: hover) {
+		&:hover &__image {
+			transform: scale(1.07);
+		}
+	}
+
+	&:focus-within &__image {
+		transform: scale(1.07);
+	}
+       
+    // .blogcard__title
+
+    &__title {
+        position: absolute;
+		top: 40.63%;
+		left: 50%;
+		transform: translateX(-50%);
+		z-index: 5;
+        }
+
+    // .blogcard__link
+
+    &__link {
+        position: relative;
+		z-index: 2;
+		margin-bottom: 15px;
+		color: #fff;
+		font-size: 17px;
+		line-height: 1.35;
+        text-transform: capitalize;
+
+         &::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background-color: currentColor;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s ease;
+        }
+
+        @media (any-hover: hover) {
+            &:hover::after {
+                transform: scaleX(1);
+            }
+        }
+    }
+}
+// ================Animations=======================
+.blogcard {
+	opacity: 0;
+	transform: translateY(35px);
+	transition:
+		opacity 0.8s ease,
+		transform 0.8s ease;
+
+	&.--watcher-view {
+		opacity: 1;
+		transform: translateY(0);
+	}
+
+   
+}
